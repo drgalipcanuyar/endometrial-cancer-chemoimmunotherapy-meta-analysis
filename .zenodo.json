@@ -1,0 +1,49 @@
+{
+  "title": "Mismatch Repair-Specific Overall Survival With First-Line Chemoimmunotherapy in Advanced or Recurrent Endometrial Cancer: Reproducibility Archive",
+  "description": "Reproducibility archive for a systematic review and meta-analysis of first-line chemoimmunotherapy in advanced or recurrent endometrial cancer according to mismatch repair status (PROSPERO CRD420261552075). The archive contains reconstructed survival records for 2,316 patients from four phase III randomized trials, digitized Kaplan–Meier coordinates, published aggregate inputs, Python analysis scripts, and generated outputs. The reconstructed records are not original individual patient data. The archive documentation describes the workflow and its limitations. The original MITO END-3 dataset and source curve images are not redistributed. The Python analysis scripts are licensed under the MIT License; author-owned derived data, original figures and documentation are licensed under CC BY 4.0. Third-party materials are excluded from these license grants; see LICENSE.md.",
+  "creators": [
+    {
+      "name": "Uyar, Galip Can",
+      "orcid": "0000-0002-0698-777X"
+    },
+    {
+      "name": "Akdoğan, Orhun"
+    },
+    {
+      "name": "Yeşilbaş, Enes"
+    },
+    {
+      "name": "Uğur Tuzcu, Tuba"
+    },
+    {
+      "name": "Altınbaş, Mustafa"
+    },
+    {
+      "name": "Yazıcı, Ozan"
+    },
+    {
+      "name": "Arık, Zafer"
+    },
+    {
+      "name": "Çakmak Öksüzoğlu, Ömür Berna"
+    },
+    {
+      "name": "Sütcüoğlu, Osman"
+    }
+  ],
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "keywords": [
+    "endometrial cancer",
+    "chemoimmunotherapy",
+    "immune checkpoint inhibitors",
+    "mismatch repair",
+    "overall survival",
+    "meta-analysis",
+    "restricted mean survival time",
+    "reproducible research"
+  ]
+}
