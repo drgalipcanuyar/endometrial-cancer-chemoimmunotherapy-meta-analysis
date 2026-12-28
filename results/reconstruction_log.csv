@@ -1,0 +1,17 @@
+trial,population,arm,n,deaths_published,deaths_reconstructed,censoring_exponent,boundary_tolerance,mean_distance_pp,events_aligned,deaths_recoded,risk_table_reproduced,median,dev24,dev36,dev12
+NRG-GY018,pMMR,ICI,291,140,140,1.0,0.0,0.098,2,0,True,44.72,-0.15,-0.01,
+NRG-GY018,pMMR,Control,295,159,159,1.189,0.0,0.092,0,0,True,35.33,-0.019,-0.112,
+RUBY Part 1,pMMR,ICI,192,97,97,1.0,0.1,0.049,0,0,True,33.93,0.035,0.122,
+RUBY Part 1,pMMR,Control,184,109,109,1.0,0.05,0.119,0,0,True,26.99,-0.161,0.038,
+AtTEnd,pMMR,ICI,269,165,165,1.0,0.0,0.096,0,0,True,30.29,0.059,,0.126
+AtTEnd,pMMR,Control,140,81,81,1.0,0.05,0.071,0,0,True,30.29,-0.044,,0.08
+DUO-E,pMMR,ICI,192,106,106,1.0,0.05,0.097,0,0,True,38.38,-0.037,-0.037,
+DUO-E,pMMR,Control,192,112,112,1.0,0.15,0.122,0,0,True,39.69,0.054,0.072,
+NRG-GY018,dMMR,ICI,111,25,25,1.0,0.0,0.06,1,0,True,,-0.03,-0.103,
+NRG-GY018,dMMR,Control,112,40,40,1.189,0.0,0.241,0,0,True,,-0.261,-0.273,
+RUBY Part 1,dMMR,ICI,53,15,15,1.0,0.0,0.043,0,0,True,,0.008,-0.007,
+RUBY Part 1,dMMR,Control,65,38,38,1.0,0.0,0.043,0,0,True,32.82,-0.036,-0.061,
+AtTEnd,dMMR,ICI,81,29,29,1.0,0.0,0.068,0,1,True,,-0.014,,0.005
+AtTEnd,dMMR,Control,44,25,25,1.0,0.0,0.097,0,0,True,31.95,-0.231,,-0.02
+DUO-E,dMMR,ICI,46,17,17,1.0,0.05,0.178,0,0,True,,0.005,0.007,
+DUO-E,dMMR,Control,49,24,24,1.0,0.1,0.166,0,0,True,50.26,-0.083,-0.105,

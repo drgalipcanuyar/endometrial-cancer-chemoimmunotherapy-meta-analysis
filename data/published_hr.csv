@@ -1,0 +1,9 @@
+trial,population,role,hr,lcl,ucl
+NRG-GY018,pMMR,phase III,0.86,0.69,1.08
+RUBY Part 1,pMMR,phase III,0.79,0.6,1.04
+AtTEnd,pMMR,phase III,1.02,0.78,1.34
+DUO-E,pMMR,phase III,0.95,0.73,1.24
+NRG-GY018,dMMR,phase III,0.56,0.34,0.92
+RUBY Part 1,dMMR,phase III,0.34,0.19,0.63
+AtTEnd,dMMR,phase III,0.49,0.28,0.83
+DUO-E,dMMR,phase III,0.57,0.3,1.05
